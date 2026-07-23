@@ -1,0 +1,16 @@
+{
+  "name": "srj-travels",
+  "version": "1.0.0",
+  "description": "SRJ Travels - Kerala Tours & Travel Web Platform",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "backend": "node backend/server.js",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "keywords": ["kerala", "tours", "travel", "srj-travels", "houseboats", "munnar", "alleppey"],
+  "author": "SRJ Travels",
+  "license": "ISC"
+}

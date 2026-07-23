@@ -1,0 +1,636 @@
+{
+  "packages": [
+    {
+      "id": "pkg-1",
+      "title": "Munnar & Alleppey Backwater Bliss",
+      "slug": "munnar-alleppey-backwater-bliss",
+      "category": "Backwater & Houseboat",
+      "duration": "4 Days / 3 Nights",
+      "durationDays": 4,
+      "price": 14999,
+      "originalPrice": 18500,
+      "rating": 4.9,
+      "reviewCount": 128,
+      "location": "Munnar & Alleppey",
+      "destinationsCovered": ["Munnar", "Alleppey", "Kochi"],
+      "featured": true,
+      "thumbnail": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "Private AC Dzire / Etios Sedan Cab for entire trip",
+        "1 Night stay in Deluxe Alleppey Houseboat with all meals",
+        "2 Nights stay in 3-Star Resort in Munnar with Breakfast",
+        "Welcome drink on arrival",
+        "Sightseeing in Munnar & Alleppey as per itinerary",
+        "Driver allowance, fuel, toll, parking & all taxes"
+      ],
+      "exclusions": [
+        "Airfare / Train tickets to Kochi",
+        "Entry fees at monuments, Eravikulam park & boating charges",
+        "Personal expenses like laundry, phone calls & tipping",
+        "GST 5%"
+      ],
+      "overview": "Experience the legendary mist-laden tea gardens of Munnar combined with a romantic overnight stay on a traditional Kerala houseboat gliding through the tranquil palm-fringed backwaters of Alleppey. Designed by SRJ Travels local experts for an unforgettable escape.",
+      "highlights": [
+        "Stroll through sprawling Cheeyappara & Valara Waterfalls en route to Munnar",
+        "Visit Tea Museum and taste authentic freshly brewed single-estate Kerala tea",
+        "Spot endangered Nilgiri Tahr at Eravikulam National Park",
+        "Overnight luxury Houseboat cruise in Vembanad Lake with traditional Kerala Sadya lunch"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Cochin & Scenic Drive to Munnar (130 km / 4 hrs)",
+          "description": "Upon arrival at Cochin International Airport (COK) or Ernakulam Railway Station, meet your friendly SRJ Travels driver. Drive through winding emerald mountain roads to Munnar. En route stop at Cheeyappara and Valara waterfalls. Check into your tea valley resort. Evening free to stroll local Munnar spice markets. Overnight stay in Munnar.",
+          "meals": "Dinner Included",
+          "accommodation": "Green Ridge Resort / Tea Valley Resort (3-Star)"
+        },
+        {
+          "day": 2,
+          "title": "Munnar Full Day Nature & Sightseeing Tour",
+          "description": "After a delicious South Indian breakfast, visit Eravikulam National Park (Rajamalai), home to the rare Nilgiri Tahr. Proceed to Mattupetty Dam, Echo Point, and Kundala Lake for pedal boating. Visit the Tata Tea Museum & spice plantation. Evening enjoy sunset view from Pothamedu Viewpoint. Overnight in Munnar.",
+          "meals": "Breakfast Included",
+          "accommodation": "Green Ridge Resort / Tea Valley Resort (3-Star)"
+        },
+        {
+          "day": 3,
+          "title": "Munnar to Alleppey Houseboat Experience (175 km / 5 hrs)",
+          "description": "After breakfast, drive down to the Venice of the East — Alleppey (Alappuzha). Board your private Deluxe Kerala Houseboat at 12:00 PM. Sip fresh coconut water as the boat glides past emerald rice paddies, village docks, and coconut groves. Enjoy freshly cooked Kerala fish fry & Karimeen meal. Sunset over Vembanad lake. Candlelight dinner and overnight on board.",
+          "meals": "Breakfast, Traditional Kerala Lunch, Evening Snacks & Dinner",
+          "accommodation": "Private Deluxe Houseboat (AC in bedroom 9 PM - 6 AM)"
+        },
+        {
+          "day": 4,
+          "title": "Alleppey Houseboat Check-out & Cochin Drop",
+          "description": "Wake up to morning birdsong over the backwaters. Enjoy morning tea/coffee and breakfast on board while cruising back to the jetty. Check out by 9:00 AM. Drive to Cochin for quick sightseeing (Chinese Fishing Nets, Fort Kochi, St. Francis Church, Mattancherry Palace) before drop at Cochin Airport/Railway station.",
+          "meals": "Breakfast Included",
+          "accommodation": "Check-out"
+        }
+      ]
+    },
+    {
+      "id": "pkg-2",
+      "title": "Kerala Complete Explorer — Hills, Wildlife & Backwaters",
+      "slug": "kerala-complete-explorer-hills-wildlife-backwaters",
+      "category": "Hill Station",
+      "duration": "6 Days / 5 Nights",
+      "durationDays": 6,
+      "price": 22499,
+      "originalPrice": 26999,
+      "rating": 5.0,
+      "reviewCount": 94,
+      "location": "Munnar, Thekkady & Alleppey",
+      "destinationsCovered": ["Munnar", "Thekkady", "Alleppey", "Kochi"],
+      "featured": true,
+      "thumbnail": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "Private AC Sedan/Innova for all transfers & tours",
+        "2 Nights in Munnar, 1 Night in Thekkady, 1 Night Houseboat, 1 Night Resort",
+        "Periyar Boat Safari tickets included",
+        "Kathakali & Kalaripayattu cultural show tickets",
+        "Daily Breakfast + Houseboat full board meals",
+        "Driver, Toll, Parking & Taxes"
+      ],
+      "exclusions": [
+        "Flight/Train tickets",
+        "Camera fees & personal expenses",
+        "GST 5%"
+      ],
+      "overview": "Immerse yourself in Kerala's grand triple crown: the tea-clad mountains of Munnar, the cardamom-scented forests and wild elephant sanctuary of Thekkady, and the soothing backwaters of Alleppey.",
+      "highlights": [
+        "Periyar Wildlife Sanctuary boat cruise to spot wild elephants and exotic birds",
+        "Spice Plantation tour with cardamom, pepper, and cinnamon tasting",
+        "Live Kathakali dance and Kalaripayattu martial arts show in Thekkady",
+        "Complete 4-destination itinerary with zero hassle transfers"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Cochin Arrival & Transfer to Munnar",
+          "description": "Meet SRJ Travels pickup team at Cochin Airport. Drive to Munnar past waterfalls and cardamom plantations. Check into resort and relax.",
+          "meals": "Dinner",
+          "accommodation": "Munnar Tea Country Resort"
+        },
+        {
+          "day": 2,
+          "title": "Munnar Sightseeing Tour",
+          "description": "Full day tour covering Eravikulam Park, Tea Museum, Mattupetty Dam, and Photo Point.",
+          "meals": "Breakfast",
+          "accommodation": "Munnar Tea Country Resort"
+        },
+        {
+          "day": 3,
+          "title": "Munnar to Thekkady Spice Land (110 km / 3.5 hrs)",
+          "description": "Drive through scenic Western Ghats to Thekkady (Periyar). Check in hotel. Afternoon guided Spice Garden walk. Evening watch traditional Kathakali and Kalaripayattu performances.",
+          "meals": "Breakfast",
+          "accommodation": "Elephant Court / Wild Corridor Resort"
+        },
+        {
+          "day": 4,
+          "title": "Periyar Boating & Drive to Alleppey",
+          "description": "Early morning boat safari on Periyar Lake inside the tiger reserve. Check out and drive to Alleppey. Overnight stay in Backwater Resort.",
+          "meals": "Breakfast",
+          "accommodation": "Lake Palace Resort Alleppey"
+        },
+        {
+          "day": 5,
+          "title": "Alleppey Houseboat Cruise",
+          "description": "Board private houseboat at noon. Enjoy backwaters, traditional meals, and sunset view.",
+          "meals": "Breakfast, Lunch, Dinner",
+          "accommodation": "Luxury Houseboat Stay"
+        },
+        {
+          "day": 6,
+          "title": "Cochin Heritage Tour & Departure",
+          "description": "Check out after breakfast. Drive to Fort Kochi for Chinese Fishing Nets & Jew Town. Drop at Cochin Airport.",
+          "meals": "Breakfast",
+          "accommodation": "Check-out"
+        }
+      ]
+    },
+    {
+      "id": "pkg-3",
+      "title": "Romantic Kerala Honeymoon Special",
+      "slug": "romantic-kerala-honeymoon-special",
+      "category": "Honeymoon",
+      "duration": "5 Days / 4 Nights",
+      "durationDays": 5,
+      "price": 28999,
+      "originalPrice": 34999,
+      "rating": 4.95,
+      "reviewCount": 176,
+      "location": "Munnar & Kumarakom",
+      "destinationsCovered": ["Munnar", "Kumarakom", "Kochi"],
+      "featured": true,
+      "thumbnail": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "Honeymoon Suite with Flower Bed Decoration & Candlelight Dinner",
+        "Honeymoon Cake & Fruit Basket in Resort",
+        "Private AC Chauffeur Car for 5 Days",
+        "2 Nights Luxury Hill Resort in Munnar with balcony valley view",
+        "2 Nights Premium Backwater Villa with Private Jacuzzi / Plunge Pool",
+        "Couples Spa Massage Session included"
+      ],
+      "exclusions": [
+        "Flights/Rail",
+        "Personal shopping & video camera permits"
+      ],
+      "overview": "Curated specially for newlyweds. Enjoy intimate moments amidst Munnar's misty tea valleys, romantic candlelit houseboat dining, and pampering Ayurvedic couple massages.",
+      "highlights": [
+        "Flower decoration & complimentary honeymoon cake upon arrival",
+        "Private sunset shikara boat ride in Kumarakom backwaters",
+        "Romantic candlelight dinner under the stars by the lake",
+        "Dedicated discreet driver catering to your pace"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Welcome to Cochin & Romantic Journey to Munnar",
+          "description": "Warm traditional flower welcome at Cochin Airport. Chauffeur driven trip to Munnar. Room decorated with fresh roses and romantic ambiance.",
+          "meals": "Candlelight Dinner Included",
+          "accommodation": "Blanket Hotel & Spa / Mountain Club Resort"
+        },
+        {
+          "day": 2,
+          "title": "Munnar Tea Trails & Sunset Point",
+          "description": "Private stroll through private tea estate, visit Kundala dam, and enjoy quiet romantic photography spots.",
+          "meals": "Breakfast & Dinner",
+          "accommodation": "Blanket Hotel & Spa"
+        },
+        {
+          "day": 3,
+          "title": "Munnar to Kumarakom Lake Resort",
+          "description": "Drive down to Kumarakom backwaters. Check in luxury water villa. Afternoon couple Ayurvedic wellness massage.",
+          "meals": "Breakfast & Dinner",
+          "accommodation": "Kumarakom Lake Resort / Zuri Kumarakom"
+        },
+        {
+          "day": 4,
+          "title": "Kumarakom Backwater Cruise & Bird Sanctuary",
+          "description": "Private shikara boat ride at golden hour across Vembanad lake. Visit Kumarakom bird sanctuary.",
+          "meals": "Breakfast & Special Seafood Dinner",
+          "accommodation": "Kumarakom Water Villa"
+        },
+        {
+          "day": 5,
+          "title": "Departure Transfer",
+          "description": "Lazy morning breakfast, leisure check-out, and drop to Cochin Airport with sweet Kerala memories.",
+          "meals": "Breakfast",
+          "accommodation": "Check-out"
+        }
+      ]
+    },
+    {
+      "id": "pkg-4",
+      "title": "Kovalam Beach & Varkala Cliff Paradise",
+      "slug": "kovalam-beach-varkala-cliff-paradise",
+      "category": "Beach & Cliff",
+      "duration": "4 Days / 3 Nights",
+      "durationDays": 4,
+      "price": 16500,
+      "originalPrice": 19999,
+      "rating": 4.85,
+      "reviewCount": 82,
+      "location": "Kovalam & Varkala",
+      "destinationsCovered": ["Kovalam", "Varkala", "Trivandrum"],
+      "featured": true,
+      "thumbnail": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "2 Nights Beachfront Hotel in Kovalam",
+        "1 Night Cliffside Resort in Varkala",
+        "Trivandrum City & Sree Padmanabhaswamy Temple Visit",
+        "AC Sedan transfers throughout",
+        "Daily Breakfast"
+      ],
+      "exclusions": ["Airfare", "Temple special entry tickets", "Water sports"],
+      "overview": "Soak in the sun at Kovalam's iconic Lighthouse Beach and experience the bohemian vibe of Varkala's red cliffside overlooks.",
+      "highlights": [
+        "Lighthouse Beach sunset walk in Kovalam",
+        "Varkala North Cliff café hopping & sunset view",
+        "Blessings at world-famous Sree Padmanabhaswamy Temple",
+        "Poovar Island Golden Sand Beach mangrove boating"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Trivandrum Arrival & Kovalam Beach",
+          "description": "Pickup from Trivandrum Airport/Railway Station. Check into Kovalam beachfront resort. Evening at Lighthouse Beach.",
+          "meals": "Breakfast",
+          "accommodation": "Uday Samudra Beach Resort Kovalam"
+        },
+        {
+          "day": 2,
+          "title": "Trivandrum Heritage & Poovar Backwaters",
+          "description": "Morning visit Padmanabhaswamy Temple, Kuthiramalika Palace. Afternoon drive to Poovar Island for mangrove boat ride.",
+          "meals": "Breakfast",
+          "accommodation": "Uday Samudra Kovalam"
+        },
+        {
+          "day": 3,
+          "title": "Kovalam to Varkala Cliff",
+          "description": "Drive to Varkala cliff (60 km). Check in cliff resort. Explore Janardhana Swamy Temple and enjoy evening beach sunset.",
+          "meals": "Breakfast",
+          "accommodation": "Clafouti Beach Resort Varkala"
+        },
+        {
+          "day": 4,
+          "title": "Departure",
+          "description": "Check out and drop to Trivandrum Airport/Railway Station.",
+          "meals": "Breakfast",
+          "accommodation": "Check-out"
+        }
+      ]
+    },
+    {
+      "id": "pkg-5",
+      "title": "Kerala Sacred Pilgrimage Yatra (Sabarimala & Guruvayur)",
+      "slug": "kerala-sacred-pilgrimage-yatra",
+      "category": "Pilgrimage",
+      "duration": "5 Days / 4 Nights",
+      "durationDays": 5,
+      "price": 13999,
+      "originalPrice": 16500,
+      "rating": 4.9,
+      "reviewCount": 65,
+      "location": "Guruvayur, Sabarimala & Chottanikkara",
+      "destinationsCovered": ["Guruvayur", "Sabarimala", "Chottanikkara", "Kochi"],
+      "featured": false,
+      "thumbnail": "https://images.unsplash.com/photo-1600100397608-f010e423b971?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1600100397608-f010e423b971?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600100397608-f010e423b971?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "Dedicated AC vehicle with experienced pilgrim-friendly driver",
+        "Hotel accommodations near temples with pure veg dining options",
+        "Temple timing assistance and VIP darshan guidance where available",
+        "All parking, driver allowance, toll fees"
+      ],
+      "exclusions": ["Pampa to Sannidhanam doli charges", "Special puja tickets"],
+      "overview": "Spiritual journey covering major Kerala temples including Guruvayur Sree Krishna Temple, Sabarimala Lord Ayyappa Temple (seasonal/virtual queue guidance), Chottanikkara Devi Temple, and Vadakkunnathan Temple Thrissur.",
+      "highlights": [
+        "Guruvayur Sree Krishna Temple Nirmalya Darshan",
+        "Anayottam (Elephant sanctuary at Punnathur Kotta)",
+        "Chottanikkara Makam / Guruthi puja darshan",
+        "Pamba river holy dip & Sabarimala trek assistance"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival Kochi & Drive to Guruvayur",
+          "description": "Pickup Kochi airport/station. Drive to Guruvayur (85 km). Afternoon temple darshan. Visit Punnathur Kotta Elephant Palace.",
+          "meals": "Dinner (Pure Veg)",
+          "accommodation": "Hotel Nandanam Guruvayur"
+        },
+        {
+          "day": 2,
+          "title": "Guruvayur to Thrissur & Chottanikkara",
+          "description": "Morning darshan. Drive to Thrissur Vadakkunnathan Temple. Continue to Chottanikkara Devi Temple for evening Guruthi.",
+          "meals": "Breakfast & Dinner",
+          "accommodation": "Hotel Temple Gate Chottanikkara"
+        },
+        {
+          "day": 3,
+          "title": "Drive to Pamba / Sabarimala Base",
+          "description": "Drive towards Nilakkal / Pamba base camp. Check in hotel near Pamba / Erumely.",
+          "meals": "Breakfast & Dinner",
+          "accommodation": "Pilgrim Lodge Pamba / Erumely"
+        },
+        {
+          "day": 4,
+          "title": "Sabarimala Sannidhanam Darshan",
+          "description": "Early morning trek from Pamba to Sannidhanam for Lord Ayyappa darshan. Return down to Pamba.",
+          "meals": "Breakfast & Dinner",
+          "accommodation": "Pilgrim Lodge"
+        },
+        {
+          "day": 5,
+          "title": "Return & Departure Drop",
+          "description": "Morning departure drive back to Cochin for return journey.",
+          "meals": "Breakfast",
+          "accommodation": "Check-out"
+        }
+      ]
+    },
+    {
+      "id": "pkg-6",
+      "title": "Wayanad Rainforest & Wildlife Trail",
+      "slug": "wayanad-rainforest-wildlife-trail",
+      "category": "Hill Station",
+      "duration": "3 Days / 2 Nights",
+      "durationDays": 3,
+      "price": 11999,
+      "originalPrice": 14500,
+      "rating": 4.88,
+      "reviewCount": 110,
+      "location": "Wayanad",
+      "destinationsCovered": ["Wayanad", "Calicut"],
+      "featured": true,
+      "thumbnail": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+      "heroImage": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1600&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop"
+      ],
+      "inclusions": [
+        "2 Nights stay in Rainforest Resort / Treehouse option",
+        "Jeep safari to Edakkal Caves & Banasura Sagar Dam",
+        "Private AC cab from Kozhikode (Calicut)",
+        "Daily Breakfast"
+      ],
+      "exclusions": ["Entry charges", "Zipline fees"],
+      "overview": "Discover North Kerala's green gem — Wayanad. Explore prehistoric cave carvings at Edakkal, Asia's largest earth dam at Banasura Sagar, and lush spice tree plantations.",
+      "highlights": [
+        "Edakkal Caves Neolithic stone carvings trek",
+        "Banasura Sagar Dam speed boating & zipline",
+        "Chembra Peak Heart-Shaped Lake view",
+        "Kuruva Island bamboo rafting"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Calicut Pickup & Drive up Wayanad Ghats",
+          "description": "Pickup Kozhikode Airport/Railway station. Ascend the 9 hairpin curves of Thamarassery Ghats. Check in resort in Vythiri/Kalpetta.",
+          "meals": "Breakfast",
+          "accommodation": "Vythiri Village Resort / Wayanad Green Villa"
+        },
+        {
+          "day": 2,
+          "title": "Wayanad Full Day Exploration",
+          "description": "Visit Edakkal Caves, Wayanad Heritage Museum, Banasura Sagar Dam, and Karlad Lake.",
+          "meals": "Breakfast",
+          "accommodation": "Vythiri Village Resort"
+        },
+        {
+          "day": 3,
+          "title": "Wildlife Safari & Calicut Drop",
+          "description": "Morning visits to Muthanga Wildlife Sanctuary and Lakkidi Viewpoint. Drop back to Calicut.",
+          "meals": "Breakfast",
+          "accommodation": "Check-out"
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dest-1",
+      "name": "Munnar",
+      "slug": "munnar",
+      "tagline": "The Emerald Tea Capital of Kerala",
+      "description": "Perched at 1,600 meters above sea level in the Western Ghats, Munnar is famous for sprawling tea plantations, misty valleys, crisp mountain air, and exotic flora like Neelakurinji.",
+      "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "September to May",
+      "attractions": ["Eravikulam National Park", "Mattupetty Dam", "Tata Tea Museum", "Anamudi Peak", "Echo Point"],
+      "category": "Hill Station"
+    },
+    {
+      "id": "dest-2",
+      "name": "Alleppey (Alappuzha)",
+      "slug": "alleppey",
+      "tagline": "Venice of the East & Houseboat Hub",
+      "description": "Interconnected canals, palm-shaded lagoons, and serene backwaters make Alleppey world-renowned for traditional Kettuvallam (houseboat) overnight cruises and coir village life.",
+      "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "August to March",
+      "attractions": ["Vembanad Lake", "Alleppey Beach", "Kuttanad Rice Paddies", "Marari Beach", "Punnamada Lake"],
+      "category": "Backwater & Houseboat"
+    },
+    {
+      "id": "dest-3",
+      "name": "Wayanad",
+      "slug": "wayanad",
+      "tagline": "Misty Hills, Caves & Rainforests",
+      "description": "Located in Northern Kerala, Wayanad offers ancient cave carvings, spice plantations, waterfalls, wildlife sanctuaries, and scenic bamboo rafting.",
+      "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "October to May",
+      "attractions": ["Edakkal Caves", "Banasura Sagar Dam", "Chembra Peak", "Kuruva Island", "Muthanga Wildlife"],
+      "category": "Hill Station"
+    },
+    {
+      "id": "dest-4",
+      "name": "Kovalam",
+      "slug": "kovalam",
+      "tagline": "Golden Crescent Beaches & Waves",
+      "description": "Famous for its red-and-white striped lighthouse overlooking a sheltered bay, Kovalam is Kerala's premier international beach resort destination.",
+      "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "September to March",
+      "attractions": ["Lighthouse Beach", "Hawah Beach", "Samudra Beach", "Halcyon Castle", "Vizhinjam Marine Aquarium"],
+      "category": "Beach & Cliff"
+    },
+    {
+      "id": "dest-5",
+      "name": "Thekkady (Periyar)",
+      "slug": "thekkady",
+      "tagline": "Wild Elephants & Spice Gardens",
+      "description": "Home to the Periyar Tiger Reserve, Thekkady offers boat safaris across Periyar Lake where wild elephant herds, gaur, and sambar deer gather at the water's edge.",
+      "image": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "October to April",
+      "attractions": ["Periyar Lake Boat Safari", "Elephant Junction", "Spice Plantation Tours", "Kadathanadan Kalari Centre"],
+      "category": "Wildlife & Spice"
+    },
+    {
+      "id": "dest-6",
+      "name": "Kumarakom",
+      "slug": "kumarakom",
+      "tagline": "Tranquil Lagoons & Bird Sanctuary",
+      "description": "Set against the vast Vembanad Lake, Kumarakom is a haven for migratory birds, luxury island resorts, and tranquil backwater canoe rides.",
+      "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "November to February",
+      "attractions": ["Kumarakom Bird Sanctuary", "Vembanad Lake", "Pathiramanal Island", "Bay Island Driftwood Museum"],
+      "category": "Backwater & Houseboat"
+    },
+    {
+      "id": "dest-7",
+      "name": "Varkala",
+      "slug": "varkala",
+      "tagline": "Red Cliffs overlooking Arabian Sea",
+      "description": "Unique coastal geological cliff formation meeting golden sand beaches, famous for clifftop cafes, Janardhana Swamy Temple, and Papanasam sacred beach.",
+      "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "October to March",
+      "attractions": ["Varkala Cliff", "Papanasam Beach", "Janardhana Swamy Temple", "Kappil Lake & Beach", "Anjengo Fort"],
+      "category": "Beach & Cliff"
+    },
+    {
+      "id": "dest-8",
+      "name": "Kochi (Cochin)",
+      "slug": "kochi",
+      "tagline": "Queen of the Arabian Sea",
+      "description": "A vibrant port city blending Portuguese, Dutch, British, and Chinese history with iconic Chinese Fishing Nets, Fort Kochi heritage, and modern culture.",
+      "image": "https://images.unsplash.com/photo-1600100397608-f010e423b971?q=80&w=800&auto=format&fit=crop",
+      "bestTimeToVisit": "All Year Round",
+      "attractions": ["Chinese Fishing Nets", "Fort Kochi St. Francis Church", "Mattancherry Dutch Palace", "Jew Town & Synagogue", "Marine Drive"],
+      "category": "Heritage & Culture"
+    }
+  ],
+  "cabs": [
+    {
+      "id": "cab-1",
+      "name": "Swift Dzire / Toyota Etios",
+      "type": "AC Sedan",
+      "capacity": "4 Passengers",
+      "luggage": "2 Large Bags",
+      "ratePerKm": 14,
+      "minPerDayKm": 200,
+      "airportRates": {
+        "cochinCOK": 1800,
+        "trivandrumTRV": 2200,
+        "calicutCCJ": 2400
+      },
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=600&auto=format&fit=crop",
+      "features": ["Air Conditioned", "Neat & Sanitized Interiors", "Polite Local Kerala Driver", "GPS Navigation", "Luggage Carrier"]
+    },
+    {
+      "id": "cab-2",
+      "name": "Toyota Innova Crysta",
+      "type": "Luxury SUV",
+      "capacity": "6-7 Passengers",
+      "luggage": "4 Large Bags",
+      "ratePerKm": 20,
+      "minPerDayKm": 200,
+      "airportRates": {
+        "cochinCOK": 2800,
+        "trivandrumTRV": 3400,
+        "calicutCCJ": 3600
+      },
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=600&auto=format&fit=crop",
+      "features": ["Captains Seats", "Rear AC Vents", "Smooth Mountain Suspension", "Ample Legroom", "Experienced Hill Driver"]
+    },
+    {
+      "id": "cab-3",
+      "name": "Force Tempo Traveller",
+      "type": "Group Minibus",
+      "capacity": "12-17 Passengers",
+      "luggage": "8+ Large Bags",
+      "ratePerKm": 26,
+      "minPerDayKm": 250,
+      "airportRates": {
+        "cochinCOK": 4500,
+        "trivandrumTRV": 5200,
+        "calicutCCJ": 5500
+      },
+      "image": "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?q=80&w=600&auto=format&fit=crop",
+      "features": ["Pushback Reclining Seats", "High Roof AC", "Sound System / LED TV", "Ideal for Large Families & Groups"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "rev-1",
+      "name": "Rajesh & Priya Sharma",
+      "location": "Mumbai, Maharashtra",
+      "rating": 5,
+      "comment": "Our 5-day honeymoon in Munnar and Alleppey organized by SRJ Travels was pure magical! Special thanks to driver Ramesh who guided us to secret tea view points and local appam-stew diners. The houseboat stay was spectacular!",
+      "tourPackage": "Munnar & Alleppey Backwater Bliss",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop",
+      "date": "July 2026"
+    },
+    {
+      "id": "rev-2",
+      "name": "Dr. Anish & Family",
+      "location": "Bengaluru, Karnataka",
+      "rating": 5,
+      "comment": "We booked an 8-seater Innova Crysta and a custom 6-day package for 6 family members. SRJ Travels was prompt, transparent with rates, and everything was seamless from COK airport pickup to checkout.",
+      "tourPackage": "Kerala Complete Explorer",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop",
+      "date": "June 2026"
+    },
+    {
+      "id": "rev-3",
+      "name": "David & Sarah Miller",
+      "location": "London, UK",
+      "rating": 5,
+      "comment": "First time in South India and SRJ Travels exceeded all our expectations! Highly professional team, English speaking driver, and beautiful clean hotels in Munnar & Thekkady. 10/10 recommendation!",
+      "tourPackage": "Wayanad & Hill Station Special",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
+      "date": "May 2026"
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "enq-101",
+      "name": "Vikram Malhotra",
+      "email": "vikram.m@gmail.com",
+      "phone": "+91 98201 12345",
+      "destination": "Munnar & Alleppey",
+      "packageTitle": "Munnar & Alleppey Backwater Bliss",
+      "travelDate": "2026-08-15",
+      "travelers": 4,
+      "category": "Backwater & Houseboat",
+      "message": "Looking for 2 Deluxe rooms in Munnar and 1 2-bedroom houseboat for family trip.",
+      "status": "New",
+      "createdAt": "2026-07-22T10:30:00Z"
+    },
+    {
+      "id": "enq-102",
+      "name": "Siddharth Verma",
+      "email": "sid.verma@yahoo.com",
+      "phone": "+91 99402 88776",
+      "destination": "Kovalam & Varkala",
+      "packageTitle": "Kovalam Beach & Varkala Cliff Paradise",
+      "travelDate": "2026-09-01",
+      "travelers": 2,
+      "category": "Honeymoon",
+      "message": "Want candle light dinner in Varkala cliff resort.",
+      "status": "In Contact",
+      "createdAt": "2026-07-21T16:15:00Z"
+    }
+  ]
+}

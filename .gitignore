@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production / Build
+dist/
+**/dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Vercel / IDE
+.vercel
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
